@@ -1,0 +1,12 @@
+HTTrack3.49-23 launched on Wed, 23 Dec 2026 16:05:28 at http://https://doom.ws/play/7a2fbb78-e225-4a40-953f-c1e31a41038e +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(webhttrack -q -%i -w http://https://doom.ws/play/7a2fbb78-e225-4a40-953f-c1e31a41038e -O "/home/user/websites/project" -%P -N0 -s2 -p3 -D -a -K0 -c4 -%k -A100000 -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar -%s -%u -f2 -%I0 -%f )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+16:05:33	Warning: 	Link https://doom.ws/play/7a2fbb78-e225-4a40-953f-c1e31a41038e not scanned (follow robots meta tag)
+
+HTTrack Website Copier/3.49-23 mirror complete in 5 seconds : 19 links scanned, 18 files written (803670 bytes overall) [254687 bytes received at 50937 bytes/sec], 803554 bytes transferred using HTTP compression in 18 files, ratio 29%, 9.5 requests per connection
+(No errors, 1 warnings, 0 messages)

@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,36046,a=>{"use strict";a.s(["HostAllowlistInjector",0,function({hosts:a}){return window.UZDOOM_ALLOWED_HOSTS=a,null}])}]);
